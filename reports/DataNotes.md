@@ -25,6 +25,17 @@ Hourly average or instant reading: unknown. Page does not say.
 
 2025 stats: 8,760 rows. Min 5,359. Max 11,359. Mean 7,682.07.
 
+File Notes:
+- 2025, 2024, 2023, 2022 has three rows for headers
+- 2021, 2020 have only one row for a header
+- 2020 Date column has time in it as well, but all 0s
+- 2025, 2020 have normal header names, but other years have "Date ?"
+- 2020 has a different column name for Control Area Load
+
+Data Notes:
+- Every March is missing a HE = 2 on the second Sunday of March for DST (23 Days)
+- and first Sunday of November a 2* indicates the extra hour gained (25 Days)
+
 ### Time rules (load)
 - HE 1 = 00:00 to 01:00 local. Each row stamps the end of the hour.
 - Local Pacific time with DST.
